@@ -7,7 +7,7 @@
   <img alt="Document Q&A that cites the exact page. Urdu news classification, trained and served. LLM apps with tests and evaluation." src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0369a1&center=true&vCenter=true&width=640&lines=Document+Q%26A+that+cites+the+exact+page;Urdu+news+classification%2C+trained+and+served;LLM+apps+with+tests+and+evaluation;FastAPI%2C+Docker+and+drift+monitoring" />
 </picture>
 
-<img alt="Open to work: AI/ML internships" src="[https://img.shields.io/badge/Open_to_work-AI%2FML_internships-7dd3fc?style=for-the-badge&labelColor=0f172a]"/>
+<img alt="Open to work: AI/ML internships" src="https://img.shields.io/badge/Open_to_work-AI%2FML_internships-7dd3fc?style=for-the-badge&labelColor=0f172a"/>
 
 </div>
 
